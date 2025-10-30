@@ -28,3 +28,4 @@ Then in your embed:
 ```
 
 Your bot will send a random image each time 🎲
+<!-- trigger rebuild -->
